@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+dist/
+
+# workspace state and outputs (regenerable; the digest is a ritual, not an archive to commit)
+friday.db
+friday.db-*
+digests/
+newsletter/
+logs/
+
+# private working notes and the live workspace
+/digest.toml
+/ops/
+/prompts/
+/CLAUDE.md
+build/
+.DS_Store

@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "friday-digest"
+version = "0.1.0"
+description = "Curation -> newsletter: a weekly cron digest of new arXiv papers, GitHub activity, and captured links. Read Friday afternoon only."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Datt Goswami" }]
+
+[project.scripts]
+friday = "friday_digest.cli:entry"
+
+[tool.setuptools.packages.find]
+include = ["friday_digest*"]

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:arxiv="http://arxiv.org/schemas/atom">
+  <title>ArXiv Query: search_query=cat:cs.LG OR cat:cs.AI</title>
+  <id>http://arxiv.org/api/query</id>
+  <updated>2026-07-11T00:00:00-04:00</updated>
+  <entry>
+    <id>http://arxiv.org/abs/2507.04321v1</id>
+    <updated>2026-07-10T17:59:59Z</updated>
+    <published>2026-07-10T17:59:59Z</published>
+    <title>Continual Learning for Coding Agents via Episodic Replay</title>
+    <summary>We study continual learning in tool-using coding agents and show that
+  episodic replay with gated distillation avoids catastrophic forgetting across
+  task suites.</summary>
+    <author><name>Ada Researcher</name></author>
+    <author><name>Grace Scholar</name></author>
+    <author><name>Alan Reviewer</name></author>
+    <author><name>Rosalind Fourth</name></author>
+    <link href="http://arxiv.org/abs/2507.04321v1" rel="alternate" type="text/html"/>
+    <link title="pdf" href="http://arxiv.org/pdf/2507.04321v1" rel="related" type="application/pdf"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.03999v2</id>
+    <updated>2026-07-09T09:30:00Z</updated>
+    <published>2026-07-09T09:30:00Z</published>
+    <title>Lifelong Learning Agents with Skill Libraries</title>
+    <summary>A skill library lets agents accumulate procedures; we benchmark
+  lifelong learning across 40 environments.</summary>
+    <author><name>Sole Author</name></author>
+    <link href="http://arxiv.org/abs/2507.03999v2" rel="alternate" type="text/html"/>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2507.01111v1</id>
+    <updated>2026-07-09T08:00:00Z</updated>
+    <published>2026-07-09T08:00:00Z</published>
+    <title>A Survey of Lattice Quantum Chromodynamics Solvers</title>
+    <summary>Solvers for lattice QCD, with no agent content whatsoever.</summary>
+    <author><name>Physics Person</name></author>
+    <link href="http://arxiv.org/abs/2507.01111v1" rel="alternate" type="text/html"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.09999v1</id>
+    <updated>2026-06-20T12:00:00Z</updated>
+    <published>2026-06-20T12:00:00Z</published>
+    <title>Continual Learning But From Last Month</title>
+    <summary>Too old for this week's harvest window.</summary>
+    <author><name>Old Timer</name></author>
+    <link href="http://arxiv.org/abs/2506.09999v1" rel="alternate" type="text/html"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+  </entry>
+</feed>

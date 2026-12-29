@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Minimal Atom Blog</title>
+  <link href="https://atom.example.org/"/>
+  <updated>2026-07-10T06:00:00Z</updated>
+  <entry>
+    <title type="html">Fast &amp;amp; &amp;lt;em&amp;gt;curious&amp;lt;/em&amp;gt; agents</title>
+    <link rel="alternate" href="/posts/fast-agents"/>
+    <link rel="enclosure" href="https://atom.example.org/audio.mp3"/>
+    <id>tag:atom.example.org,2026:fast-agents</id>
+    <updated>2026-07-10T06:00:00Z</updated>
+    <author><name>Robin Author</name></author>
+    <summary>Relative links should resolve against the feed URL.</summary>
+  </entry>
+  <entry>
+    <title>Entry without alternate rel</title>
+    <link rel="self" href="https://atom.example.org/posts/self-only"/>
+    <id>tag:atom.example.org,2026:self-only</id>
+    <updated>2026-07-09T06:00:00Z</updated>
+    <content type="xhtml"><div xmlns="http://www.w3.org/1999/xhtml">Mixed <b>xhtml</b> content.</div></content>
+  </entry>
+</feed>

@@ -1,0 +1,38 @@
+[
+  {
+    "tag_name": "v0.4.0",
+    "name": "ShinkaEvolve 0.4.0",
+    "html_url": "https://github.com/SakanaAI/ShinkaEvolve/releases/tag/v0.4.0",
+    "body": "## Highlights\n- Async evaluation pool\n- <b>Better</b> island migration",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-07-09T08:00:00Z"
+  },
+  {
+    "tag_name": "v0.4.1-rc1",
+    "name": "Release candidate",
+    "html_url": "https://github.com/SakanaAI/ShinkaEvolve/releases/tag/v0.4.1-rc1",
+    "body": "Testing only",
+    "draft": false,
+    "prerelease": true,
+    "published_at": "2026-07-10T08:00:00Z"
+  },
+  {
+    "tag_name": "v0.3.0",
+    "name": "Old release",
+    "html_url": "https://github.com/SakanaAI/ShinkaEvolve/releases/tag/v0.3.0",
+    "body": "Ancient history",
+    "draft": false,
+    "prerelease": false,
+    "published_at": "2026-05-01T08:00:00Z"
+  },
+  {
+    "tag_name": "v0.5.0-draft",
+    "name": "Unpublished draft",
+    "html_url": "https://github.com/SakanaAI/ShinkaEvolve/releases/tag/v0.5.0-draft",
+    "body": "Should never appear",
+    "draft": true,
+    "prerelease": false,
+    "published_at": "2026-07-10T09:00:00Z"
+  }
+]
